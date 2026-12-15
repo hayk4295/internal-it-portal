@@ -1,0 +1,9 @@
+{
+  "portal_title": "Lab IT Service Directory",
+  "services": [
+    {"id":"device-repair","title":"Laptop repair","category":"Hardware","summary":"Learn what information to collect before a laptop repair request.","contact":"Lab hardware desk"},
+    {"id":"account-recovery","title":"Account recovery","category":"Access","summary":"Use the approved recovery process. Never include passwords or one-time codes.","contact":"Lab identity desk"},
+    {"id":"network-access","title":"Guest Wi-Fi","category":"Connectivity","summary":"Check the visitor network policy before requesting help.","contact":"Lab connectivity desk"},
+    {"id":"loaner-request","title":"Borrow a laptop","category":"Hardware","summary":"Review the loaner equipment checklist before requesting a temporary device.","contact":"Lab equipment desk"}
+  ]
+}
